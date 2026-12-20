@@ -1,0 +1,14 @@
+{
+  "name": "teum-parking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "시간제 사유 주차 공간 예약 시제품",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test tests/core.test.cjs",
+    "test:server": "node tests/server.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": { "playwright": "1.66.0" }
+}
